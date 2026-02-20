@@ -1,0 +1,22 @@
+{
+    "name": "vasu/admin-theme",
+    "description": "Vasu AdminLTE Theme Integrated AdminLTE3 Theme",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.0",
+        "jeroennoten/laravel-adminlte": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Vasu\\AdminlteTheme\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Vasu\\AdminlteTheme\\AdminlteThemeServiceProvider"
+            ]
+        }
+    }
+}
